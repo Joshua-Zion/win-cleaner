@@ -30,7 +30,7 @@
 ### 从源码运行
 
 ```bash
-git clone https://github.com/JoshuaCharonTOA/win-cleaner.git
+git clone https://github.com/Joshua-Zion/win-cleaner.git
 cd win-cleaner
 pip install pyinstaller
 python win_cleaner.py
@@ -68,4 +68,4 @@ python -m PyInstaller --onefile --windowed --name "Win预装软件清理" win_cl
 
 ## 📝 License
 
-MIT © JoshuaCharonTOA
+MIT © Joshua-Zion
